@@ -34,7 +34,6 @@ summary(model1)
 
     #Histogram of Costs
 hist(cohort$cost)
-
     #Histogram of Costs Split out by Cardiac Event
 ggplot(cohort, aes(x = cost, fill = cardiac)) +
 geom_histogram(position = "stack", binwidth = 100) +
